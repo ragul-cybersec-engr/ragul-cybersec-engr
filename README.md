@@ -31,19 +31,19 @@
 ```bash
 ragul@security-ops:~$ whoami
 ```
-> [!]
+> [!TIP]
 > Cybersecurity Graduate — building hands-on offensive security expertise.
 
 ```bash
 ragul@security-ops:~$ cat objective.txt
 ```
-> [!]
+> [!TIP]
 > Become a highly skilled Web & API Penetration Tester through practical projects, labs, CTFs, and continuous learning.
 
 ```bash
 ragul@security-ops:~$ cat mindset.txt
 ```
-> [!]
+> [!TIP]
 > Offensive thinking. Defensive impact. Always learning. Always improving.
 
 <br>
