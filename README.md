@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=150&section=header&text=RAGUL%20S&fontSize=48&fontColor=00FF9C&fontAlignY=42&desc=CYBERSECURITY%20GRADUATE%20%7C%20ETHICAL%20HACKER&descAlignY=68&descSize=18&descColor=00FF9C&fontFamily=Fira%20Code&animation=fadeIn" width="100%" alt="Ragul S — Cybersecurity Graduate | Ethical Hacker"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=150&section=header&text=RAGUL%20S&fontSize=48&fontColor=00FF9C&fontAlignY=42&desc=CYBERSECURITY%20GRADUATE%20%7C%20ETHICAL%20HACKER&descAlignY=68&descSize=18&descColor=00FF9C&fontFamily=Fira%20Code&animation=fadeIn" width="100%" alt="Ragul S — Cybersecurity Graduate | Penetration Tester | VAPT"/>
 
 ### Web Application Security · API Security · Offensive Security
 
