@@ -29,19 +29,19 @@
 ## 💻 Terminal Session
 
 ```bash
-ragul@security-ops:~$ whoami
+ragul@security-engr:~$ whoami
 ```
 > [!TIP]
 > Cybersecurity Graduate — building hands-on offensive security expertise.
 
 ```bash
-ragul@security-ops:~$ cat objective.txt
+ragul@security-engr:~$ cat objective.txt
 ```
 > [!TIP]
 > Become a highly skilled Web & API Penetration Tester through practical projects, labs, CTFs, and continuous learning.
 
 ```bash
-ragul@security-ops:~$ cat mindset.txt
+ragul@security-engr:~$ cat mindset.txt
 ```
 > [!TIP]
 > Offensive thinking. Defensive impact. Always learning. Always improving.
